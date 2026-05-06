@@ -1,7 +1,5 @@
-import LoginPage from "./components/LoginPage";
-
 function App() {
-  return <LoginPage />;
+  return <h3>Hello Sagar</h3>;
 }
 
 export default App;
