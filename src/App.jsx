@@ -1,5 +1,11 @@
+import Accordian from "./Components/Accordian";
+
 function App() {
-  return <h3>Hello Sagar</h3>;
+  return (
+    <h3>
+      <Accordian />
+    </h3>
+  );
 }
 
 export default App;
