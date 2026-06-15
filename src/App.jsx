@@ -1,10 +1,10 @@
-import Accordian from "./Components/Accordian";
+import SortableList from "./Components/SortableList";
 
 function App() {
   return (
-    <h3>
-      <Accordian />
-    </h3>
+    <>
+      <SortableList />
+    </>
   );
 }
 
